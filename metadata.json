@@ -1,0 +1,6 @@
+{
+  "name": "Pareek Packers & Movers",
+  "description": "Household shifting trucks across Delhi NCR. Book Tata Ace and Bolero Pickup with fair load-weight and distance pricing via Call or WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --color-whatsapp: #15803D;
+  --color-whatsapp-hover: #166534;
+  --color-on-whatsapp: #FFFFFF;
+
+  --color-light-primary: #002741;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #0F3D5E;
+  --color-light-on-primary-container: #CEE5FF;
+
+  --color-light-secondary: #904D00;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFDCC3;
+  --color-light-on-secondary-container: #4D2600;
+
+  --color-light-tertiary: #371F00;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FFEEDF;
+  --color-light-on-tertiary-container: #482900;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #F9F9FC;
+  --color-light-on-background: #1A1C1E;
+  --color-light-surface: #F9F9FC;
+  --color-light-surface-dim: #DADADD;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F3F3F6;
+  --color-light-surface-container: #EEEDF1;
+  --color-light-surface-container-high: #E8E8EB;
+  --color-light-surface-container-highest: #E2E2E5;
+  --color-light-on-surface: #1A1C1E;
+  --color-light-surface-variant: #DEE3EB;
+  --color-light-on-surface-variant: #42474E;
+  --color-light-outline: #72777E;
+  --color-light-outline-variant: #C2C7CE;
+  --color-light-inverse-surface: #2F3033;
+  --color-light-inverse-on-surface: #F1F0F4;
+  --color-light-inverse-primary: #A3CAF2;
+
+  --font-display: "Slabo 13px", Georgia, serif;
+  --font-headline: "Slabo 13px", Georgia, serif;
+  --font-title: "PT Sans", system-ui, sans-serif;
+  --font-body: "PT Sans", system-ui, sans-serif;
+  --font-label: "PT Sans", system-ui, sans-serif;
+  --font-mono: "PT Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    font-family: var(--font-body);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}

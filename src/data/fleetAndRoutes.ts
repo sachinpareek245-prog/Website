@@ -1,3 +1,7 @@
+import heroTruckFallback from '../assets/images/hero_truck_ncr_1795939981613.jpg';
+import tataAceFallback from '../assets/images/fleet_tata_ace_1795939982650.jpg';
+import boleroPickupFallback from '../assets/images/fleet_bolero_pickup_1795939981658.jpg';
+
 export type TruckId = 'tata-ace' | 'bolero-pickup';
 export type NcrAreaId = 'Delhi' | 'Noida' | 'Gurugram' | 'Faridabad' | 'Ghaziabad';
 export type LoadTierId = 'light' | '1rk' | '1bhk' | '2bhk';
@@ -65,7 +69,7 @@ export const CONTACT_INFO = {
 export const HERO_MEDIA = {
   primaryImageUrl:
     'https://lh3.googleusercontent.com/aida/ALJJyrDn4O9b5C7QoWJjY1PhUCQzuEniIsipzczM0bOSMcjNZnuDJEs2b46FSneBJBIYX2A-RvBsbO0TkLMzgWYn78HfRW_lskZsFZFsC8SstdsVKhXthr18glhyeLjG8q7LO7XWvGhCr59ueeHnKCuMdi9HOSkPikTNEW7t-zWbSCuJmnKWFdm-pipWRjp0u8AsRkd3-IisPT_p-I4r02ExGw3oUTPPBybsSSEPpjlA8FXy3XVn3AWo-0pL',
-  fallbackImageUrl: '/src/assets/images/hero_truck_ncr_1795939981613.jpg',
+  fallbackImageUrl: heroTruckFallback,
   alt: 'White Tata Ace cargo truck parked on a sunlit residential street in Delhi NCR',
 };
 
@@ -85,7 +89,7 @@ export const FLEET_TRUCKS: TruckSpec[] = [
     whatsappQuickText: 'Book Tata Ace for Local Delhi NCR Shift',
     primaryImageUrl:
       'https://lh3.googleusercontent.com/aida/ALJJyrAlDMFwVp3U0I_fkoORaHRFJ598jEBVMYdiTSF-7GeqVwO4zvvjPD-oHmcR-TSlhDWv7rOKXPth5ZTKObdufDLdgtihzInrXP8ExAsIoIZvNckaENfGMrEz5FV2qGPgPL1ylaGrT_Mfitm_8pxbk6EIntAK9kdrWAAx1J9_52hangVBTowRHsra3AvycoxycrYyKqz0zncnhbTk_NjyIUS4h3X4bbcolLNxSXZSfYPZP_eTo_bP5THC',
-    fallbackImageUrl: '/src/assets/images/fleet_tata_ace_1795939982650.jpg',
+    fallbackImageUrl: tataAceFallback,
     imageAlt: 'White Tata Ace mini cargo truck',
     baseLocalFareInr: 850,
   },
@@ -104,7 +108,7 @@ export const FLEET_TRUCKS: TruckSpec[] = [
     whatsappQuickText: 'Book Bolero Pickup for Local Delhi NCR Shift',
     primaryImageUrl:
       'https://lh3.googleusercontent.com/aida/ALJJyrC1JpzG5encjZTbqQcJNTc0pplOLyrHxtKk4KoS5g5ezzgSrwmECyKsm-ANm_apATFwsXlWR401exne_-QsdX9VupcmqoYT1NbqAplR8NdFSpVVZ5l2oGPcH2jI636p6G8YYZjif-HEopfSM7uv7oGd2A0ms5KMVqnQ8yXLGBS1Y6QhsI_NsZjy0bJY8IWHSqT5pJawV8zQp0HepI5rYU4iQP8fetn8b4OTDuE1vxqqTF-YDehp4VZRgRaP7_o',
-    fallbackImageUrl: '/src/assets/images/fleet_bolero_pickup_1795939981658.jpg',
+    fallbackImageUrl: boleroPickupFallback,
     imageAlt: 'Bolero Pickup flatbed truck',
     baseLocalFareInr: 1250,
   },
